@@ -1,0 +1,7 @@
+google-cloud-functions
+google-cloud-storage
+pyspark
+functions-framework==3.*
+pandas
+fsspec
+gcsfs

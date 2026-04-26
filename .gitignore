@@ -1,0 +1,10 @@
+venv/
+.ssh/
+.bash_history
+.bashrc
+.profile
+.cache/
+.config/
+.gsutil/
+venv/
+**/venv/

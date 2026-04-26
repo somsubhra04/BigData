@@ -1,0 +1,6 @@
+pandas
+pyspark
+google-cloud-storage
+functions-framework==3.*
+kafka-python
+google-cloud-pubsub
